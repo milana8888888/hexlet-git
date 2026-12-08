@@ -1,3 +1,3 @@
 
 git is awesome!
-новое задание
+новое заданиеexperiment with amend
